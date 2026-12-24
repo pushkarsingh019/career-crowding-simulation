@@ -160,7 +160,7 @@ strong {
     border-radius: 12px;
     margin: 1rem 0rem;
     border: var(--primary-color) 1px solid
-};
+}
 
 .form .button-cta {
     padding: 10px 12px;
@@ -247,7 +247,7 @@ strong {
     grid-template-columns: 1fr 1fr 1fr;
     column-gap: 1.1rem;
     padding: 25px 10px;
-};
+}
 
 .screen .admin-hero {
     padding: 100px 20px;
@@ -293,7 +293,7 @@ strong {
 .instructions {
     text-align: left;
     padding: 2rem 10rem;
-};
+}
 
 .instructions a{
     text-decoration: none;
@@ -304,7 +304,7 @@ strong {
     border-radius: 12px;
     width: 10rem;
     height: 10rem
-};
+}
 
 
 
@@ -320,7 +320,7 @@ strong {
 .explanation a {
     text-decoration: none;
     color: #1d4ed8;
-};
+}
 
 /* debrief */
 .explanation {

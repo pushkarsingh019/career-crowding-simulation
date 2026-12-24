@@ -1,0 +1,9 @@
+{
+  "git": {
+    "deploymentEnabled": {
+      "security-updates-20261224": false
+    }
+  },
+  "framework": "vite",
+  "outputDirectory": "build"
+}

@@ -82,7 +82,7 @@ function App() {
       let { data } = await axios.get(`${socketInUse}`);
       setChoicesData(data.data);
     }
-    getChartData();
+    getChartData().catch(() => setChoicesData([]));
   }, []);
 
   useEffect(() => {
